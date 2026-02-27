@@ -1,0 +1,17 @@
+<h1>Mi catalogo</h1>
+<br>
+<div class="datos">
+    <h2>Crear un producto</h2>
+
+    <div class="product">
+        <label>Nombre</label>
+        <input type="text" [(ngModel)]="name">
+    </div>
+
+    <div class="product">
+        <label>Precio</label>
+        <input type="number" [(ngModel)]="price">
+    </div>
+
+    <button (click)="addProduct()">Agregar</button>
+</div>

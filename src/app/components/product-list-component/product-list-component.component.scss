@@ -1,0 +1,82 @@
+/* ===== CONTENEDOR (HOME) ===== */
+:host {
+  display: flex;
+  flex-wrap: wrap;   /* permite que bajen si no caben */
+  gap: 20px;         /* espacio entre tarjetas */
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ===== TARJETA DEL PRODUCTO ===== */
+div {
+  flex: 1 1 260px;   /* mínimo 260px */
+  max-width: 300px;
+
+  position: relative;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* Hover elegante */
+div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== TÍTULO ===== */
+h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #2d2d2d;
+  font-weight: 600;
+}
+
+/* ===== PRECIO ===== */
+.price {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #667eea;
+}
+
+/* ===== BOTÓN CIRCULAR X ===== */
+span {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+
+  width: 30px;
+  height: 30px;
+
+  background: linear-gradient(135deg, #ff4d4d, #ff1a1a);
+  color: white;
+
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 0;
+  cursor: pointer;
+
+  box-shadow: 0 4px 10px rgba(255, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* X interna */
+span::before {
+  content: "✕";
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Hover botón */
+span:hover {
+  transform: scale(1.15) rotate(90deg);
+  box-shadow: 0 6px 15px rgba(255, 0, 0, 0.5);
+}
